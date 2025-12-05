@@ -1,2 +1,6 @@
 go.mod
 .DS_Store
+
+
+# Fichier perso pour par foutre le bazar
+.idea/
